@@ -22,8 +22,8 @@ jobs:
       pull-requests: write
       issues: write
     steps:
-      - uses: actions/checkout@v5
-      - uses: renovatebot/github-action@v46.2.4
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: renovatebot/github-action@5402b206248e5a8c8427a15102702eb9c1793efc # v46.2.4
         with:
           # RENOVATE_TOKEN, when set, is a fine-grained PAT on this repository
           # with Contents, Pull requests, Issues and Workflows: Read and write.
