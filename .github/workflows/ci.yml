@@ -39,4 +39,4 @@ jobs:
           # Keep in step with the apps. Not below the Go version in go.mod:
           # the action installs a prebuilt binary and golangci-lint refuses to
           # run when the Go it was built with is older than the target.
-          version: v2.13.2
+          version: v2.16.0
